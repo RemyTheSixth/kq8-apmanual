@@ -1,0 +1,11 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+  "Glitches": {"yaml_option": ["glitches_allowed"]},
+  "Clipping": {"yaml_option": ["clipping_allowed"]},
+  "Progressive Armor": {"yaml_option": ["progressive_armor"]},
+  "Progressive Weapons": {"yaml_option": ["progressive_weapons"]},
+  "Armor": {"yaml_option": ["!progressive_armor"]},
+  "Melee Weapons": {"yaml_option": ["!progressive_weapons"]},
+  "Ranged Weapons": {"yaml_option": ["!progressive_weapons"]},
+  "World": {"yaml_option": ["open_world"]}
+}

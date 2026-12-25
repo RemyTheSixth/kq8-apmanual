@@ -1,0 +1,11 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.options.schema.json",
+  "user": {
+    "glitches_allowed": {"display_name": "Allow minor glitches", "type": "Toggle", "default": false, "group": "Logic", "description": ["Allow glitches like getting stuff through walls, jumping the river styx, etc"]},
+    "clipping_allowed": {"display_name": "Allow wall clipping glitch", "type": "Toggle", "default": false, "group": "Logic", "description": ["Allow clipping through walls in logic"]},
+    "progressive_armor": {"display_name": "Progressive armor", "type": "Toggle", "default": true, "group": "Items", "description": ["Disable to get any armor at any moment"]},
+    "progressive_weapons": {"display_name": "Progressive weapons", "type": "Toggle", "default": true, "group": "Items", "description": ["Disable to get any weapon at any moment"]},
+    "starting_map": {"display_name": "Start with Magic Map", "type": "Toggle", "default": false, "group": "Items", "description": ["Enable to start with the magic map"]},
+    "open_world": {"display_name": "Open world", "type": "Toggle", "default": false, "group": "Logic", "description": ["Enable to disable region logic up until snowbreak", "(every level is accesible via commands)"]}
+  }
+}

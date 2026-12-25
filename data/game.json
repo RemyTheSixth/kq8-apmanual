@@ -1,0 +1,12 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "MaskOfEternity",
+  "creator": "RemyTheSixth",
+  "filler_item_name": "50 Coins",
+  "death_link": false,
+  "starting_items": [
+    {"items": ["Fists"]},
+    {"items": ["Magic Map"], "yaml_option": ["starting_map"]},
+    {"items": ["Keep Key", "Magic Map"], "yaml_option": ["open_world"]}
+  ]
+}
