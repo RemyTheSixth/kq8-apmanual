@@ -120,7 +120,7 @@
     {"name": "Guard House - Below the trapdoor (Ice Shard)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key|"},
     {"name": "Guard House - Chest (Deciphering Amulet)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key|"},
     {"name": "Guard House - Item in the corner (Rock)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key|"},
-    {"name": "Guard House - Gap in the door (Ice Lever)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key| AND |Ice Shard| AND (|Flame Sword| OR |Progressive Melee Weapon:11|) AND |Ice Crossbow|"},
+    {"name": "Guard House - Gap in the door (Ice Lever)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key| AND |Ice Shard| AND (|Flame Sword| OR |Progressive Melee Weapon:11|) AND (|Ice Crossbow| OR |Progressive Ranged Weapon:9|)"},
     {"name": "Guard House - Chest (Piece of the Mask)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key| AND |Ice Lever|"},
     {"name": "Guard House - Craft with the electric chair (Power Spell)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "prehint": true, "requires": "|Rope and Hook| AND |Basilisk Tongue| AND |Golden Mushroom Piece| AND |Blue Adamant|"},
     {"name": "Gryph King (Blue Adamant)", "category": ["Frozen Reaches"], "region": "Frozen Reaches", "requires": "|Rope and Hook| AND |Jail Key|"},
