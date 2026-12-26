@@ -29,3 +29,6 @@ small region - place item is located (item that is there in vanilla)
 * Open world mode
 * Progressive armor and weapons
 * Glitched logic support (needs testing)
+
+## AI disclosure
+* i didn't use AI
